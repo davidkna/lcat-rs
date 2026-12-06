@@ -17,4 +17,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Docs | Format
-        uses: dprint/check@7dc032d8874778fc024f6f9b4a7e6d896782c330 # v2.5
+        uses: dprint/check@84bad67496489d795764b52b60d0667746b2961f # v2.7
