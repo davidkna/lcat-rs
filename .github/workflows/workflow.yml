@@ -10,7 +10,9 @@ on:
 jobs:
   build:
     name: Build Nix targets
-    environment: ${{ github.ref == 'refs/heads/main' && github.repository == 'davidkna/lcat-rs' && 'production' || 'ci' }}
+    environment:
+      name: ${{ case(github.ref == 'refs/heads/main' && github.repository == 'davidkna/lcat-rs', 'production', 'ci') }}
+      deployment: false
     strategy:
       matrix:
         os:
