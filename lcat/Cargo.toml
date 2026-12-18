@@ -12,7 +12,7 @@ description = "Another lolcat in rust! Full unicode support, escapes for ANSI es
 default = ["clap"]
 
 [dependencies]
-anstyle = "1.0.14"
+anstyle = "1.0.15"
 anstyle-lossy = "1.1.6"
 bstr = "1.13.1"
 clap = { version = "4.6.7", features = ["derive", "wrap_help"], optional = true }
