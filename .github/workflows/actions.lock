@@ -9,7 +9,7 @@ workflows:
         - 'rust-lang/crates-io-auth-action@v1.0.5'
     '.github/workflows/format-workflow.yml':
         - 'actions/checkout@v7.0.1'
-        - 'dprint/check@v2.5'
+        - 'dprint/check@v2.7'
     '.github/workflows/workflow.yml':
         - 'actions/checkout@v7.0.1'
         - 'cachix/cachix-action@v18.0.0'
@@ -43,9 +43,9 @@ dependencies:
         commit: 'sha1-c06f6a0003f7c6165a00c89d1697731c9e8a5c72'
         owner_id: 110581826
         repo_id: 321270638
-    'dprint/check@v2.5':
-        ref: 'v2.5'
-        commit: 'sha1-7dc032d8874778fc024f6f9b4a7e6d896782c330'
+    'dprint/check@v2.7':
+        ref: 'v2.7'
+        commit: 'sha1-84bad67496489d795764b52b60d0667746b2961f'
         owner_id: 64226271
         repo_id: 347730676
         uses:
