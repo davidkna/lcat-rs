@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/deploy.yml':
         - 'actions/checkout@v7.0.1'
-        - 'release-plz/action@v0.5.140'
+        - 'release-plz/action@v0.5.149'
         - 'rust-lang/crates-io-auth-action@v1.0.5'
     '.github/workflows/format-workflow.yml':
         - 'actions/checkout@v7.0.1'
@@ -38,9 +38,9 @@ dependencies:
         commit: 'sha1-3dc140bfc76c49fbd4dd958429132e3746bcb086'
         owner_id: 36824654
         repo_id: 212301524
-    'cargo-bins/cargo-binstall@c06f6a0003f7c6165a00c89d1697731c9e8a5c72':
-        ref: 'v1.25.2'
-        commit: 'sha1-c06f6a0003f7c6165a00c89d1697731c9e8a5c72'
+    'cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536':
+        ref: 'v1.29.0'
+        commit: 'sha1-4d49f1d1ac88532b821c23d8f99c7ead3753d536'
         owner_id: 110581826
         repo_id: 321270638
     'dprint/check@v2.7':
@@ -55,15 +55,15 @@ dependencies:
         commit: 'sha1-33d7b85da1a04171e211befe2c739303b9a4c066'
         owner_id: 9919
         repo_id: 259445878
-    'release-plz/action@v0.5.140':
-        ref: 'v0.5.140'
-        commit: 'sha1-18641b6c63063cc5ff8786ebf69cd57e8541bae1'
+    'release-plz/action@v0.5.149':
+        ref: 'v0.5.149'
+        commit: 'sha1-9e6a522cd311cdbedafbbb111a9aa82d2f97f90b'
         owner_id: 188756284
         repo_id: 476470908
         uses:
-            - 'cargo-bins/cargo-binstall@c06f6a0003f7c6165a00c89d1697731c9e8a5c72'
+            - 'cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536'
             - 'release-plz/git-config@59144859caf016f8b817a2ac9b051578729173c4'
-            - 'taiki-e/install-action@f7e5d7c961414b23f5b25b2da9294395d08513ad'
+            - 'taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a'
     'release-plz/git-config@59144859caf016f8b817a2ac9b051578729173c4':
         ref: 'v0.1.2'
         commit: 'sha1-59144859caf016f8b817a2ac9b051578729173c4'
@@ -74,9 +74,9 @@ dependencies:
         commit: 'sha1-c6f97d42243bad5fab37ca0427f495c86d5b1a18'
         owner_id: 5430905
         repo_id: 1008931044
-    'taiki-e/install-action@f7e5d7c961414b23f5b25b2da9294395d08513ad':
-        ref: 'v2.87.26'
-        commit: 'sha1-f7e5d7c961414b23f5b25b2da9294395d08513ad'
+    'taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a':
+        ref: 'v2.90.12'
+        commit: 'sha1-43dc658ea8a4fa76c68a84c0acd17c34169b6e2a'
         owner_id: 43724913
         repo_id: 442947557
     'zizmorcore/zizmor-action@v0.9.2':
