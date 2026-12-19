@@ -13,7 +13,7 @@ workflows:
     '.github/workflows/workflow.yml':
         - 'actions/checkout@v7.0.1'
         - 'cachix/cachix-action@v18.0.0'
-        - 'cachix/install-nix-action@v31.11.5'
+        - 'cachix/install-nix-action@v32.1.1'
     '.github/workflows/zizmor.yml':
         - 'actions/checkout@v7.0.1'
         - 'zizmorcore/zizmor-action@v0.9.2'
@@ -33,9 +33,9 @@ dependencies:
         commit: 'sha1-982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         owner_id: 36824654
         repo_id: 211717886
-    'cachix/install-nix-action@v31.11.5':
-        ref: 'v31.11.5'
-        commit: 'sha1-3dc140bfc76c49fbd4dd958429132e3746bcb086'
+    'cachix/install-nix-action@v32.1.1':
+        ref: 'v32.1.1'
+        commit: 'sha1-f0447bf06aa65bf41cbcb8dc59be1676534b620c'
         owner_id: 36824654
         repo_id: 212301524
     'cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536':
