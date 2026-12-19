@@ -36,7 +36,7 @@ download = [
 # Lib
 deku = "0.21.0"
 fastrand = "2.5.0"
-itertools = "0.15.0"
+itertools = "0.16.0"
 memchr = "2.8.4"
 thiserror = "2.0.21"
 
