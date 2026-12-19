@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/deploy.yml':
         - 'actions/checkout@v7.0.1'
         - 'release-plz/action@v0.5.149'
-        - 'rust-lang/crates-io-auth-action@v1.0.5'
+        - 'rust-lang/crates-io-auth-action@v1.0.6'
     '.github/workflows/format-workflow.yml':
         - 'actions/checkout@v7.0.1'
         - 'dprint/check@v2.7'
@@ -69,9 +69,9 @@ dependencies:
         commit: 'sha1-59144859caf016f8b817a2ac9b051578729173c4'
         owner_id: 188756284
         repo_id: 735058483
-    'rust-lang/crates-io-auth-action@v1.0.5':
-        ref: 'v1.0.5'
-        commit: 'sha1-c6f97d42243bad5fab37ca0427f495c86d5b1a18'
+    'rust-lang/crates-io-auth-action@v1.0.6':
+        ref: 'v1.0.6'
+        commit: 'sha1-3268eb413133e2960fa4ae0e963ca76380c54cd9'
         owner_id: 5430905
         repo_id: 1008931044
     'taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a':
