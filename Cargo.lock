@@ -581,7 +581,7 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
 name = "lcat"
-version = "0.8.1"
+version = "0.8.2"
 dependencies = [
  "anstyle",
  "anstyle-lossy",
@@ -595,7 +595,7 @@ dependencies = [
 
 [[package]]
 name = "lcowsay"
-version = "0.5.14"
+version = "0.5.15"
 dependencies = [
  "clap",
  "hyphenation",
@@ -645,7 +645,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "lolcow-fortune"
-version = "0.2.1"
+version = "0.2.2"
 dependencies = [
  "clap",
  "deku",
